@@ -1,0 +1,46 @@
+{
+  "terminal": {
+    "id": "log-04",
+    "optional": [
+      "pos",
+      "cabin"
+    ],
+    "separateContexts": true,
+    "bufferBytes": 1400,
+    "restrictedProfile": "status-only"
+  },
+  "sessions": {
+    "drive-a": {
+      "driver": "person-a",
+      "vehicle": "car-04",
+      "scheduled": [
+        10000,
+        106000
+      ]
+    }
+  },
+  "permissions": {
+    "follow-up": {
+      "roles": [
+        "sales"
+      ],
+      "requiresActiveConsent": true,
+      "chunkedDelivery": true
+    },
+    "event-review": {
+      "roles": [
+        "reviewer"
+      ],
+      "requiresCase": true,
+      "allowedChannels": [
+        "status",
+        "pos"
+      ],
+      "maxIntervalMs": 24000,
+      "minimumChannels": [
+        "status"
+      ],
+      "deadlineMs": 120000
+    }
+  }
+}
