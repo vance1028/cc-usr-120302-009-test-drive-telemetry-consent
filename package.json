@@ -8,6 +8,9 @@
   },
   "scripts": {
     "check": "node tools/inspect-capture.mjs",
-    "test": "node --test"
+    "test": "node --test",
+    "start": "node src/server.mjs",
+    "scenario": "node scripts/run-scenario.mjs",
+    "sim": "node scripts/simulate-vehicle.mjs"
   }
 }
